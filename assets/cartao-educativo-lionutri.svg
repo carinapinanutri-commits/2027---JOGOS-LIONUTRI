@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="80mm" height="120mm" viewBox="0 0 800 1200"
+     role="img" aria-labelledby="title description">
+  <title id="title">Biblioteca de Descobertas — Lio Nutri — Mountain Food</title>
+  <desc id="description">Cartão vertical em papel marfim para apresentar um jogo de cartas educativo sobre alimentação, ciência e vida. Uma ilustração botânica em aquarela ocupa o canto inferior direito.</desc>
+  <image x="0" y="0" width="800" height="1200"
+         preserveAspectRatio="none"
+         href="cartao-brinde-lionutri-base.jpg"
+         xlink:href="cartao-brinde-lionutri-base.jpg" />
+
+  <g fill="#384039">
+    <text x="82" y="103" font-family="DejaVu Serif, Georgia, serif" font-size="28" letter-spacing="0.2">Lio Nutri</text>
+    <text x="83" y="132" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2.6" fill="#6D7568">MOUNTAIN FOOD</text>
+
+    <path d="M82 169 H142" fill="none" stroke="#A9745B" stroke-width="2" />
+    <text x="82" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.55" fill="#9B6D55">BIBLIOTECA DE DESCOBERTAS</text>
+    <text x="82" y="254" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.45" fill="#6D7568">ALIMENTAÇÃO  ·  CIÊNCIA  ·  VIDA</text>
+
+    <text x="80" y="360" font-family="DejaVu Serif, Georgia, serif" font-size="72">Cada alimento</text>
+    <text x="80" y="448" font-family="DejaVu Serif, Georgia, serif" font-size="72">tem uma</text>
+    <text x="80" y="536" font-family="DejaVu Serif, Georgia, serif" font-size="72">história.</text>
+
+    <path d="M82 574 C116 570 152 572 198 575" fill="none" stroke="#79806F" stroke-width="1.7" />
+
+    <text x="82" y="642" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#4A5048">Um jogo de cartas com pistas</text>
+    <text x="82" y="685" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#4A5048">e desafios para explorar a</text>
+    <text x="82" y="728" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#4A5048">origem dos alimentos, a ciência</text>
+    <text x="82" y="771" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#4A5048">e as transformações do cotidiano.</text>
+
+    <text x="83" y="865" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.35" fill="#687260">PISTAS  ·  SEQUÊNCIAS</text>
+    <text x="83" y="898" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.35" fill="#687260">IDEIAS  ·  MISSÕES</text>
+
+    <text x="82" y="1059" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#7C7467">UM PRESENTE DA</text>
+    <text x="82" y="1110" font-family="DejaVu Serif, Georgia, serif" font-size="31" fill="#465043">Sublimar</text>
+  </g>
+</svg>
