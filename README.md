@@ -34,14 +34,19 @@ Cinco fundos PNG independentes, sem texto, em 2:3 e preparados para 80 × 120 mm
 
 ## Série fotográfica
 
-Cinco imagens originais em linguagem fotográfica editorial, inspiradas nas referências de gastronomia premium e lifestyle outdoor. Os PNGs verticais medem 848 × 1264 px; a direção visual combina luz natural, pedra e aço, tons neutros e verdes, com acentos de frutas vermelhas.
+Dez imagens originais em linguagem fotográfica editorial, inspiradas nas referências de gastronomia premium e lifestyle outdoor. Os PNGs verticais variam de 848 × 1264 px a 1696 × 2528 px. A direção visual combina luz natural, pedra e aço, tons neutros e verdes, com acentos de frutas vermelhas.
 
-- [Prancha geral da série](assets/campanha/prancha-serie-fotografica.jpg)
+- [Prancha geral com as dez cenas](assets/campanha/prancha-serie-fotografica.jpg)
 - [Pergunta & Descoberta — preparo artesanal de um coquetel cítrico](assets/campanha/foto-pergunta-descoberta.png)
+- [Bebida de frutas vermelhas — berries, gelo e cristal](assets/campanha/foto-frutas-vermelhas-bebida.png)
 - [Pistas da Origem — ingredientes, grãos e pós de frutas](assets/campanha/foto-pistas-origem.png)
 - [Antes, Depois e Por Quê — comparação de duas bebidas](assets/campanha/foto-antes-depois.png)
 - [Cesta de Ideias — trufas de coco e frutas vermelhas](assets/campanha/foto-cesta-ideias.png)
+- [Sorbet de frutas — framboesa e coco](assets/campanha/foto-sorbet-frutas.png)
+- [Confeitaria artesanal — finalização com pó de framboesa](assets/campanha/foto-chef-finaliza-frutas.png)
 - [Expedição do Conhecimento — refeição outdoor na montanha](assets/campanha/foto-expedicao-conhecimento.png)
+- [Café da manhã no acampamento — aveia quente e frutas](assets/campanha/foto-preparo-cafe-campamento.png)
+- [Pausa na trilha — lanche com vista para as montanhas](assets/campanha/foto-lanche-pausa-na-trilha.png)
 
 ## Regenerar os PDFs das cartas
 
